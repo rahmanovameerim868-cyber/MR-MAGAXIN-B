@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURELIUS | Расмий люкс дүкөнү</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container">
+            <nav>
+                <a href="#" class="brand-logo">AURE<span>LIUS</span></a>
+                <ul class="nav-links">
+                    <li><a href="#shop" class="active">Коллекциялар</a></li>
+                    <li><a href="#">Кийимдер</a></li>
+                    <li><a href="#">Булгаары</a></li>
+                    <li><a href="#">Бут кийим</a></li>
+                    <li><a href="#">Белектер</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <div class="cart-icon-wrapper" id="cart-btn">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4H6z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <path d="M16 10a4 4 0 01-8 0"></path>
+                        </svg>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <p>Жаңы коллекция Жаз/Жай 2024</p>
+            <h1>ТҮБӨЛҮКТҮҮ ЭЛЕГАНТТУУЛУК</h1>
+            <a href="#shop" class="btn-luxury">Дүкөнгө өтүү</a>
+        </div>
+    </section>
+
+    <!-- Shop Content -->
+    <main class="container" id="shop">
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">Бардыгы</button>
+            <button class="filter-btn" data-category="jackets">Курткалар</button>
+            <button class="filter-btn" data-category="t-shirts">Футболкалар</button>
+            <button class="filter-btn" data-category="trousers">Шымдар</button>
+            <button class="filter-btn" data-category="shoes">Бут кийим</button>
+            <button class="filter-btn" data-category="accessories">Аксессуарлар</button>
+        </div>
+
+        <div class="products-grid" id="products-container">
+            <!-- Products injected by JS -->
+        </div>
+    </main>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>КАРДАРЛАРДЫН ПИКИРЛЕРИ</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"Сапаты укмуш. Ар бир деталь кылдаттык менен иштелип чыккан. Чыныгы люкс деңгээли."</p>
+                    <span class="testimonial-author">Азамат Исаков</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"AURELIUS менин стилимди толугу менен өзгөрттү. Жеткирүү абдан тез жана таңгакталышы сонун экен."</p>
+                    <span class="testimonial-author">Белек Нурланов</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Кездемелери абдан жагымдуу. Көптөн бери мындай сапаттуу шымдарды таба албай жүргөн элем."</p>
+                    <span class="testimonial-author">Мирлан Садыков</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-logo">AURELIUS</span>
+                    <p style="font-size: 0.8rem; opacity: 0.6; margin-bottom: 20px;">
+                        Биз дүйнөдөгү эң мыкты материалдарды колдонуу менен заманбап мырзалар үчүн классикалык кийимдерди жаратабыз.
+                    </p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" style="color: white; opacity: 0.5;">IG</a>
+                        <a href="#" style="color: white; opacity: 0.5;">FB</a>
+                        <a href="#" style="color: white; opacity: 0.5;">X</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>КАРДАРЛАР ҮЧҮН</h4>
+                    <ul>
+                        <li><a href="#">Байланыш</a></li>
+                        <li><a href="#">Жеткирүү шарттары</a></li>
+                        <li><a href="#">Кайтарып берүү</a></li>
+                        <li><a href="#">Өлчөмдөр таблицасы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>КОМПАНИЯ</h4>
+                    <ul>
+                        <li><a href="#">Биз жөнүндө</a></li>
+                        <li><a href="#">Дүкөндөр</a></li>
+                        <li><a href="#">Карьера</a></li>
+                        <li><a href="#">Саясатыбыз</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>ЖАҢЫЛЫКТАРГА ЖАЗЫЛУУ</h4>
+                    <input type="email" placeholder="Электрондук почтаңыз" class="newsletter-input">
+                    <button class="btn-luxury" style="width: 100%; padding: 10px;">Жазылуу</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 AURELIUS LUXURY GROUP. БАРДЫК УКУКТАР КОРГОЛГОН.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h3>СИЗДИН КОРЗИНАҢЫЗ</h3>
+            <span class="close-cart" id="close-cart">&times;</span>
+        </div>
+        <div id="cart-items" style="flex-grow: 1; overflow-y: auto;">
+            <!-- Items -->
+        </div>
+        <div style="border-top: 1px solid var(--glass-border); padding-top: 20px;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                <span>ЖАЛПЫ СУММАСЫ:</span>
+                <span id="cart-total-price">0 €</span>
+            </div>
+            <button class="btn-luxury" style="width: 100%;">БУЙРУТМА БЕРҮҮ</button>
+        </div>
+    </div>
+</body>
+<script src="./javascript.js"></script>
+</html>
